@@ -6,4 +6,3 @@ export default defineConfig({
   base: '/IRONPULSE-/',
   plugins: [react(), tailwindcss()],
 })
-
